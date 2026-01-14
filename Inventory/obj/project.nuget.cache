@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "bmgd7aZNQivXDA/euRo3iWseA0Eh9+QvcTALdlM11O2osG1LQYniz4mRUxyOvrr2/v66FQhK0ZGx0g9+d4vIYg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ACER\\Documents\\Sekolah\\Kuliah\\Tugas\\Program\\Program Orientasi Objek\\Latihan VB\\Q Inventory\\Inventory\\Inventory\\Inventory.vbproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ACER\\.nuget\\packages\\system.data.odbc\\8.0.0\\system.data.odbc.8.0.0.nupkg.sha512",
+    "C:\\Users\\ACER\\.nuget\\packages\\system.text.encoding.codepages\\8.0.0\\system.text.encoding.codepages.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
